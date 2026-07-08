@@ -18,7 +18,7 @@ WORKDIR /app
 
 COPY . .
 
-RUN composer install --no-dev --optimize-autoloaderdir
+RUN composer install --optimize-autoloaderdir
 
 RUN cp .env.example .env || true
 
