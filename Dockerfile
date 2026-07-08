@@ -33,4 +33,5 @@ RUN php artisan key:generate --force || true
 
 EXPOSE 8080
 
+CMD npm install && npm run build && npm run dev
 CMD php artisan serve --host=0.0.0.0 --port=8080
